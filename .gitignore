@@ -1,0 +1,31 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large or generated lab artefacts (keep source, docs and small result figures)
+output/
+output_fixed/
+labs/**/output/
+labs/**/output_fixed/
+labs/**/plot_*.png
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.mp4
+*.pdf
+
+# Raw source archive, if someone places it here
+_source/

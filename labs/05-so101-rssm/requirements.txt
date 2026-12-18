@@ -1,0 +1,5 @@
+# Python 3.10+
+# A GPU is optional; without CUDA the notebook skips live training and uses the official checkpoint.
+torch>=2.2
+numpy>=1.24
+matplotlib>=3.7
